@@ -4,16 +4,13 @@
   "generatedAt": "2026-12-13T21:00:00Z",
   "entries": {
     "entries/2019-05-first-blinks.md": {
-      "sha": "c8f13896a8f4c67d5ff9d7ca56033e69556f1fd0e3a005afedeb5597a642ed9f",
-      "locked": false
+      "sha256": "1f8aab29fbbc663d3e671b32e31d13442d6d953e6123f4ce0fe2da3a1af62b21"
     },
     "entries/2019-06-mqtt-vocabulary.md": {
-      "sha": "e9012cdfb2269f640835a6a1d2b316148cc520f01ea9b77e582d6bb55f1ab363",
-      "locked": false
+      "sha256": "562b481eb96f7f06c4016dc4e6ec4b805988db2e2195ae14290306cb919330ff"
     },
     "entries/2020-02-listening-and-shelf.md": {
-      "sha": "47bb6331d25416a8d6b633669e2dcf20164fee9f258c8d5ed117804348d4da49",
-      "locked": false
+      "sha256": "8e25dc8b44139b2740939d635c9aebd0f50ea8b7c03d30c37b61f2b127287e3f"
     }
   }
 }

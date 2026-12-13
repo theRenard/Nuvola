@@ -3,7 +3,7 @@ title: "Giving the cloud a proper vocabulary"
 date: 2019-06-10
 summary: "Rewriting the MQTT side so the lamp speaks the same language as HomeKit, then teaching it to read the temperature and humidity of the room."
 tags: ["project"]
-status: "draft"
+status: "published"
 period:
   from: 2019-06-05
   to: 2019-06-10

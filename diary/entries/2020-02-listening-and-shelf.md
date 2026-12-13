@@ -1,9 +1,9 @@
 ---
-title: "Listening for a sleeping child, and putting it all on a shelf"
+title: "Listening to the room, and putting it all on a shelf"
 date: 2020-02-01
 summary: "A sound sensor wired into a small state machine, a pile of library IDs, and finally a README with the only pictures this project will ever have."
 tags: ["project"]
-status: "draft"
+status: "published"
 period:
   from: 2019-06-18
   to: 2020-02-01

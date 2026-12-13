@@ -3,7 +3,7 @@ title: "A cloud that learns to blink"
 date: 2019-05-31
 summary: "The first nights with an ESP8266, ten neopixels and a single button: lights on, lights off, and a long press that did more than I planned."
 tags: ["project"]
-status: "draft"
+status: "published"
 period:
   from: 2019-05-27
   to: 2019-05-31
@@ -15,7 +15,7 @@ reconstructed: true
 generated: true
 ---
 
-The plan was simple, and very personal: a lamp for my daughter that talks to the rest of the house. Day one of the repo was the usual ritual, an empty PlatformIO project for an ESP8266 board, a CI file that I probably never looked at again, and a folder of README stubs that I also never touched. Very professional.
+The plan was simple, and very personal: a lamp that talks to the rest of the house. Day one of the repo was the usual ritual, an empty PlatformIO project for an ESP8266 board, a CI file that I probably never looked at again, and a folder of README stubs that I also never touched. Very professional.
 
 The first real thing that worked was ten neopixels. I started from the stock example of the NeoPixelBus library, the one that cycles red, green, blue and white, and kept the example's comment about "this example assumes 4 pixels" even though I had ten. The comment is still lying in the code, and I still can't be bothered to fix it.
 
