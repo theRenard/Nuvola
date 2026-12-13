@@ -1,6 +1,19 @@
 {
   "version": 1,
-  "lastCommit": null,
-  "generatedAt": null,
-  "entries": {}
+  "lastCommit": "3854acff5ef6253e49782bafaacb69fc67e2e813",
+  "generatedAt": "2026-12-13T21:00:00Z",
+  "entries": {
+    "entries/2019-05-first-blinks.md": {
+      "sha": "c8f13896a8f4c67d5ff9d7ca56033e69556f1fd0e3a005afedeb5597a642ed9f",
+      "locked": false
+    },
+    "entries/2019-06-mqtt-vocabulary.md": {
+      "sha": "e9012cdfb2269f640835a6a1d2b316148cc520f01ea9b77e582d6bb55f1ab363",
+      "locked": false
+    },
+    "entries/2020-02-listening-and-shelf.md": {
+      "sha": "47bb6331d25416a8d6b633669e2dcf20164fee9f258c8d5ed117804348d4da49",
+      "locked": false
+    }
+  }
 }
